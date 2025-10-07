@@ -1,0 +1,539 @@
+    /* BANNER CSS */
+    .hero {
+      background: url('../image/1.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 50, 100, 0.6);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .btn-custom {
+      margin: 10px;
+      padding: 10px 25px;
+      font-size: 1rem;
+      border-radius: 6px;
+    }
+    #logo {
+      width: 50px;
+      height: 50px;
+    }
+        .feature-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    }
+    .icon-circle {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 32px;
+    }
+    .pink { background: #fde6ef; color: #000; }
+    .blue { background: #e1f7f7; color: #000; }
+    .green { background: #e6f9ea; color: #000; }
+    
+    .section-title {
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 50px;
+      height: 3px;
+      background: #42a5f5;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+    .team-img {
+      border-radius: 8px;
+      max-width: 100%;
+    }
+        .team-section {
+      margin: 60px 0;
+    }
+    .team-img {
+      border-radius: 8px;
+      max-width: 100%;
+    }
+
+
+    /* Navbar Brand Logo */
+#logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Navbar Styling */
+.navbar {
+  padding: 10px 0;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+/* Search Bar Styling */
+.navbar form input[type="search"] {
+  border-radius: 6px;
+  padding: 6px 12px;
+  border: none;
+  outline: none;
+  width: 180px;
+  transition: width 0.3s ease-in-out;
+}
+
+.navbar form input[type="search"]:focus {
+  width: 220px;
+  box-shadow: 0 0 8px rgba(66, 165, 245, 0.5);
+}
+
+.navbar form button {
+  border-radius: 6px;
+  padding: 6px 12px;
+  transition: 0.3s ease;
+}
+
+.navbar form button:hover {
+  background: #0d6efd;
+  color: #fff !important;
+}
+
+    /* About css */
+
+      .about-header {
+      background-color: #f4f9fc;
+      padding: 40px 0;
+    }
+    .about-header h2 {
+      margin: 0;
+    }
+
+    /* SERVICE CSS */
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      margin: 0;
+      padding: 0;
+    }
+    .service-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .service-text {
+      flex: 1;
+      padding: 30px;
+    }
+    .service-text h2 {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+      border-bottom: 1px solid #dfe6f0;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .service-text ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+    .service-text ul li {
+      margin-bottom: 10px;
+      font-size: 15px;
+      color: #333;
+    }
+    .service-text .btn {
+      display: inline-block;
+      background: #007bff;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .service-text .btn:hover {
+      background: #0056b3;
+    }
+    .service-image {
+      flex: 1;
+    }
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px 0 0 8px;
+    }
+      /* PRICING CSS */
+
+      body {
+      background: #f5fbfd;
+    }
+    .pricing-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 30px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+    .pricing-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+    }
+    .pricing-title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .pricing-price {
+      font-size: 36px;
+      font-weight: bold;
+      color: #5ca5c5;
+    }
+    .pricing-period {
+      color: #777;
+      margin-bottom: 20px;
+    }
+    .pricing-features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px 0;
+    }
+    .pricing-features li {
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    .pricing-features li.inactive {
+      color: #aaa;
+      text-decoration: line-through;
+    }
+    .btn-custom {
+      background: #0d2b33;
+      color: #fff;
+      padding: 8px 25px;
+      border-radius: 25px;
+      font-weight: 500;
+    }
+    .btn-custom:hover {
+      background: #083944;
+    }
+        body {
+      background: #f7fcfe;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .section-title h2 {
+      font-weight: 600;
+      color: #333;
+      position: relative;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+    .section-title h2::after {
+      content: "";
+      width: 40px;
+      height: 3px;
+      background: #5ca5c5;
+      display: block;
+      margin: 6px auto 0 auto;
+      border-radius: 2px;
+    }
+    .section-subtitle {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #555;
+      font-size: 15px;
+    }
+
+    /* MACHINE CSS     */
+    
+    .product-card {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain; 
+      border-radius: 8px;
+      margin-bottom: 15px;
+      background: #f8f8f8; 
+      padding: 10px;
+    }
+    .product-title {
+      font-weight: 600;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .product-desc {
+      font-size: 14px;
+      color: #555;
+    }
+   
+    /* ATTAR CSS */
+
+    body {
+  background: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+header {
+  background: #f1f6f8;
+  padding: 18px 0;
+  border-bottom: 1px solid #e6eef2;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #3a454b;
+}
+.breadcrumb {
+  background: transparent;
+  margin-bottom: 0;
+  padding: 0;
+}
+.section-title {
+  text-align: center;
+  margin: 40px 0 10px;
+  font-weight: 700;
+  color: #2f3a3f;
+}
+.underline {
+  width: 48px;
+  height: 4px;
+  background: #6fb1d6;
+  display: block;
+  margin: 8px auto 28px;
+  border-radius: 2px;
+}
+.prod-card {
+  border: 1px solid #e7ecef;
+  border-radius: 6px;
+  padding: 22px;
+  height: 100%;
+  background: #fff;
+}
+.prod-img {
+  max-height: 220px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 14px auto;
+}
+.prod-title {
+  color: #2f9ad6;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.prod-desc {
+  color: #666;
+  font-size: .95rem;
+  margin-top: 8px;
+}
+.card-col {
+  display: flex;
+  align-items: stretch;
+}
+
+/* TEAM CSS */
+
+    body {
+      background: #fff;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    header {
+      background:#f1f6f8;
+      padding:18px 0;
+      border-bottom:1px solid #e6eef2;
+    }
+
+    .brand {
+      font-weight:700;
+      font-size:1.6rem;
+      color:#3a454b;
+    }
+
+    .breadcrumb {
+      background:transparent;
+      margin-bottom:0;
+      padding:0;
+    }
+
+    .section-title {
+      text-align:center;
+      margin:40px 0 10px;
+      font-weight:700;
+      color:#2f3a3f;
+    }
+
+    .underline {
+      width:48px;
+      height:4px;
+      background:#6fb1d6;
+      display:block;
+      margin:8px auto 28px;
+      border-radius:2px;
+    }
+
+    .team-card {
+      text-align:center;
+      padding:15px;
+    }
+
+    .team-img {
+      max-height:260px;
+      object-fit:contain;
+      margin-bottom:12px;
+    }
+
+    .team-name {
+      font-weight:600;
+      color:#2f3a3f;
+    }
+
+    .team-role {
+      color:#3a8fb9;
+      font-size:.9rem;
+      letter-spacing:.5px;
+      text-transform:uppercase;
+    }
+
+    /* CONTACT CSS */
+
+    body {
+      background: #f8f9fa;
+      font-family: Arial, sans-serif;
+    }
+    .contact .info-box {
+      padding: 20px;
+      background: #fff;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.08);
+      border-radius: 8px;
+      text-align: center;
+    }
+    .contact .info-box i {
+      font-size: 32px;
+      color: #4db6e2;
+      margin-bottom: 10px;
+    }
+    .contact .form-control {
+      border-radius: 4px;
+    }
+    .contact button {
+      background: #4db6e2;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      padding: 10px 20px;
+    }
+    .contact button:hover {
+      background: #399fc2;
+    }
+    .breadcrumb {
+      background: transparent;
+      margin-bottom: 20px;
+    }
+
+    /* TESTIMONIAL CSS */
+
+        body {
+      background: #fff;
+      font-family: Arial, sans-serif;
+    }
+    .testimonial {
+      padding: 60px 0;
+    }
+    .testimonial .image img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .testimonial .content h5 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .testimonial .content p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.6;
+    }
+        body {
+      font-family: Arial, sans-serif;
+    }
+    .page-header {
+      background: #f1f7fa;
+      padding: 20px 0;
+    }
+    .page-header h2 {
+      font-weight: bold;
+      margin: 0;
+    }
+    .breadcrumb {
+      background: transparent;
+      margin: 0;
+      padding: 0;
+    }
+    .breadcrumb a {
+      text-decoration: none;
+      color: #3a9bdc;
+    }
+    .breadcrumb .active {
+      color: #555;
+    }
+
+     /* APPOINTMENT CSS */
+
+        body { 
+      background:#f6f8fa;
+     }
+    .card-centered { max-width:800px; 
+      margin:40px auto;
+     }
+    .shadow-soft { 
+      box-shadow:0 6px 22px rgba(20,20,40,0.06);
+     }
+    .required::after { 
+      content:" *"; 
+      color:#d00;
+       margin-left:2px;
+       }

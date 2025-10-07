@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zara Clinic</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<style>
+/* Navbar default */
+.navbar {
+  background-color: rgb(34, 167, 167);
+  transition: background-color 0.3s ease-in-out;
+}
+
+.navbar .nav-item:hover {
+  background-color: rgba(0, 0, 0, 0.2); 
+  border-radius: 5px;
+}
+/* Footer link hover effect */
+footer .list-unstyled li a:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 3px 6px; /* optional: adds spacing so bg is visible */
+  transition: background-color 0.3s ease-in-out;
+}
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-auto-rows: 200px;
+  gap: 15px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.4s;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Large variations */
+.gallery-item.wide {
+  grid-column: span 2;
+}
+
+.gallery-item.tall {
+  grid-row: span 2;
+}
+
+
+.choose-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+.choose-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.icon-box {
+  width: 70px;
+  height: 70px;
+  background-color: rgb(34, 167, 167);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 2rem;
+  transition: background 0.3s;
+}
+.choose-card:hover .icon-box {
+  background-color: #1d8c8c; /* darker shade on hover */
+}
+
+</style>
+
+<body>
+ <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark  fixed-top" style="background-color: rgb(34, 167, 167);">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="../image/clinic logo.png" alt="Logo" class="me-2" id="logo" style="height:40px;">
+      Zara Clinic
+    </a>
+
+    <!-- Toggle Button (for mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Items -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <!-- Left Side: Links -->
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active " href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link " href="service.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link " href="products.html">Products</a></li>
+
+      
+        <li class="nav-item"><a class="nav-link " href="index.html">Feedback</a></li>
+        
+        <li class="nav-item">
+          <a class="btn btn-light  ms-2" href="contact.html" style="color: rgb(34, 167, 167);">Appointment</a>
+        </li>
+      </ul>
+
+     <!-- Right Side: Search Bar -->
+<form class="d-flex ms-3 mt-2 mt-lg-0">
+  <input class="form-control me-2" type="search" placeholder="Search..." aria-label="Search">
+  <button class="btn btn-light" style="color: rgb(34, 167, 167);" type="submit">
+    <i class="fa fa-search"></i>
+  </button>
+</form>
+
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+      <h6 class="fw-bold">Why Choose Us</h6>
+      <h1 class="display-4 fw-bold">Where Hope Meets Healing</h1>
+      <div>
+       
+        <a href="#data" class="btn btn-light btn-custom">Read More</a>
+      </div>
+    </div>
+</section>
+
+ 
+
+  <!-- About Clinic Section -->
+  <section class="py-5" id="data">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="../image/team.jpg" class="img-fluid rounded" alt="Clinic">
+        </div>
+        <div class="col-md-6">
+          <h2 class="mb-3">Who We Are</h2>
+          <p style="text-align: justify;">At Zara Clinic, we provide highly specialized treatments with modern equipment and certified professionals. Our goal is to create a welcoming environment where every patient feels cared for and valued.</p>
+          <p>From medical therapies to alternative healing methods, our clinic combines science with compassion to ensure you receive the best healthcare experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4">Our Mission & Vision</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card mission-card h-100 p-4">
+            <i class="bi bi-heart-pulse-fill  fs-1 mb-3" style="color:rgb(34, 167, 167);"></i>
+            <h5>Our Mission</h5>
+            <p>To provide patient-centered care that promotes healing, well-being, and trust, ensuring accessible healthcare for all.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card mission-card h-100 p-4">
+            <i class="bi bi-eye-fill fs-1 mb-3" style="color:rgb(34, 167, 167)";></i>
+            <h5>Our Vision</h5>
+            <p>To be recognized as a leading healthcare provider, blending innovation and compassion for healthier communities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Team -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Meet Our Team</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card team-card border-0 shadow-sm">
+            <a href=""><img src="../image/d1.jpg" class="card-img-top" alt="Doctor"></a>
+            <div class="card-body">
+              <h5 class="card-title">Dr. Ayesha Malik</h5>
+              <p class="card-text">Physiotherapist</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card team-card border-0 shadow-sm">
+            <a href=""><img src="../image/d2.jpg" class="card-img-top" alt="Doctor"></a>
+            <div class="card-body">
+              <h5 class="card-title">Dr. Nabeel Khan</h5>
+              <p class="card-text">Cardiologist</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card team-card border-0 shadow-sm">
+            <a href=""><img src="../image/d3.jpg" class="card-img-top" alt="Doctor"></a>
+            <div class="card-body">
+              <h5 class="card-title">Dr. Sara Ahmed</h5>
+              <p class="card-text">Therapy Specialist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Why Choose Us -->
+<section class="py-5" style="background-color:#f9f9f9;">
+  <div class="container text-center">
+    <h2 class="mb-5 fw-bold">Why Choose <span style="color:rgb(34, 167, 167);">Zara Clinic?</span></h2>
+    <div class="row g-4">
+      
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0 h-100 p-4 choose-card">
+          <div class="icon-box mx-auto mb-3">
+            <i class="bi bi-hospital-fill"></i>
+          </div>
+          <h6 class="fw-semibold">Modern Equipment</h6>
+          <p class="text-muted small">We use the latest technology to ensure accurate diagnosis and effective treatment.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0 h-100 p-4 choose-card">
+          <div class="icon-box mx-auto mb-3">
+            <i class="bi bi-people-fill"></i>
+          </div>
+          <h6 class="fw-semibold">Expert Doctors</h6>
+          <p class="text-muted small">Our certified doctors and therapists bring years of experience to patient care.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0 h-100 p-4 choose-card">
+          <div class="icon-box mx-auto mb-3">
+            <i class="bi bi-heart-fill"></i>
+          </div>
+          <h6 class="fw-semibold">Patient-Centered Care</h6>
+          <p class="text-muted small">We prioritize your comfort and well-being, tailoring every treatment to your needs.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0 h-100 p-4 choose-card">
+          <div class="icon-box mx-auto mb-3">
+            <i class="bi bi-award-fill"></i>
+          </div>
+          <h6 class="fw-semibold">Trusted Services</h6>
+          <p class="text-muted small">With proven results, we’ve earned the trust of our patients for reliable healthcare.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+ <!-- Footer -->
+<footer class="text-light pt-5 pb-3" style="background-color: rgb(34, 167, 167);">
+  <div class="container">
+    <div class="row">
+      
+      <!-- Logo Column -->
+      <div class="col-md-3">
+        <img src="../image/clinic logo.png" alt="Zara Clinic Logo" class="img-fluid mb-3" style="max-width: 150px;">
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3">
+        <h5 class="text-uppercase mb-3" style="color: rgb(19, 75, 75)";>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+          <li><a href="service.html" class="text-light text-decoration-none">Services</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Services -->
+      <div class="col-md-3">
+        <h5 class="text-uppercase mb-3" style="color: rgb(19, 75, 75)";>Our Services</h5>
+        <ul class="list-unstyled">
+         <li><a href="service.html" class="text-light text-decoration-none">Beauty Aids</a></li>
+          <li><a href="service.html" class="text-light text-decoration-none">Medical Aids</a></li>
+          <li><a href="service.html" class="text-light text-decoration-none">Alternative Therapies</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="col-md-3">
+        <h5 class="text-uppercase mb-3" style="color: rgb(19, 75, 75)";>Contact Us</h5>
+        <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>123 Main Street, City</p>
+        <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+92 300 1234567</p>
+        <p><i class="bi bi-envelope-fill me-2"></i>info@zaraclinic.com</p>
+        <div>
+          <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-light">
+    <div class="text-center">
+      <p class="mb-0" style="color: rgb(19, 75, 75)";>&copy; 2025 Zara Clinic. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

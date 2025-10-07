@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zara Clinic</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<style>
+/* Navbar default */
+.navbar {
+  background-color: rgb(34, 167, 167);
+  transition: background-color 0.3s ease-in-out;
+}
+
+.navbar .nav-item:hover {
+  background-color: rgba(0, 0, 0, 0.2); 
+  border-radius: 5px;
+}
+/* Footer link hover effect */
+footer .list-unstyled li a:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 3px 6px; /* optional: adds spacing so bg is visible */
+  transition: background-color 0.3s ease-in-out;
+}
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-auto-rows: 200px;
+  gap: 15px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.4s;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Large variations */
+.gallery-item.wide {
+  grid-column: span 2;
+}
+
+.gallery-item.tall {
+  grid-row: span 2;
+}
+</style>
+
+<body>
+ <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark  fixed-top" style="background-color: rgb(34, 167, 167);">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="../image/clinic logo.png" alt="Logo" class="me-2" id="logo" style="height:40px;">
+      Zara Clinic
+    </a>
+
+    <!-- Toggle Button (for mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Items -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <!-- Left Side: Links -->
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active " href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link " href="service.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link " href="products.html">Products</a></li>
+
+      
+               <li class="nav-item"><a class="nav-link " href="index.html">Feedback</a></li>
+
+        
+        <li class="nav-item">
+          <a class="btn btn-light  ms-2" href="contact.html" style="color: rgb(34, 167, 167);">Appointment</a>
+        </li>
+      </ul>
+
+     <!-- Right Side: Search Bar -->
+<form class="d-flex ms-3 mt-2 mt-lg-0">
+  <input class="form-control me-2" type="search" placeholder="Search..." aria-label="Search">
+  <button class="btn btn-light" style="color: rgb(34, 167, 167);" type="submit">
+    <i class="fa fa-search"></i>
+  </button>
+</form>
+
+    </div>
+  </div>
+</nav>
+
+ 
+
+ 
+<!-- Therapies Page -->
+<section class="hero-section text-white d-flex align-items-center" style="background: url('../image/9.jpg') center/cover no-repeat; height: 70vh;">
+  <div class="container text-center">
+    <h1 class="display-4 fw-bold">Discover Our Therapies</h1>
+    <a href="#data" class="btn btn-light btn-lg mt-3">Explore Now</a>
+  </div>
+</section>
+
+
+
+<!-- Beauty Aids -->
+<section class="therapy-section py-5" id="data">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="../image/beauty therapy.jpg" class="img-fluid rounded shadow" alt="Beauty Therapy" >
+      </div>
+      <div class="col-md-6">
+        <h2 class="mb-3">Beauty Aids</h2>
+        <p class="lead">Our Beauty Aids therapies include <strong>relaxation sessions, facial treatments, and rejuvenation therapies</strong> that refresh your skin, reduce stress, and restore a youthful glow. Perfect for those seeking self-care and stress relief.</p>
+        <ul>
+          <li>Relaxation & Massage Therapy</li>
+          <li>Hydrating Facials & Skin Care</li>
+          <li>Rejuvenation Treatments</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Medical Aids -->
+<section class="therapy-section py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center flex-md-row-reverse">
+      <div class="col-md-6">
+        <img src="../image/aroma therapy (2).jpg" class="img-fluid rounded shadow" alt="Medical Therapy" >
+      </div>
+      <div class="col-md-6">
+        <h2 class="mb-3">Medical Aids</h2>
+        <p class="lead">Our certified experts provide <strong>physiotherapy, osteopathy, and rehabilitation treatments</strong> to help patients recover mobility, relieve chronic pain, and strengthen their bodies after injury or surgery.</p>
+        <ul>
+          <li>Physiotherapy Sessions</li>
+          <li>Osteopathy for Pain Relief</li>
+          <li>Rehabilitation Treatments</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Alternative Therapies -->
+<section class="therapy-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="../image/aroma therapy (1).jpg" class="img-fluid rounded shadow" alt="Alternative Therapy">
+      </div>
+      <div class="col-md-6">
+        <h2 class="mb-3">Alternative Therapies</h2>
+        <p class="lead">Explore the power of <strong>aromatherapy, acupuncture, and holistic healing methods</strong> that aim to balance the body, mind, and spirit. These natural therapies provide stress relief, energy balance, and emotional wellness.</p>
+        <ul>
+          <li>Aromatherapy with Essential Oils</li>
+          <li>Traditional Acupuncture</li>
+          <li>Holistic Healing Practices</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Video Experience -->
+<section class="video-section text-center text-white py-5" style="background:#222;">
+  <div class="container">
+    <h2 class="mb-4">Experience Our Therapies</h2>
+    <p class="mb-4">Watch a glimpse of how our therapies help clients relax and heal.</p>
+    
+    <div class="ratio ratio-16x9 mx-auto" style="max-width: 800px;">
+      <video autoplay muted loop playsinline class="w-100 rounded">
+        <source src="../image/t video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+  </div>
+</section>
+
+
+<style>
+  .therapy-section h2 {
+    color: #2c3e50;
+    font-weight: 600;
+  }
+  .therapy-section p.lead {
+    font-size: 1.1rem;
+    color: #555;
+  }
+  .therapy-section ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .therapy-section ul li::before {
+    
+    color: rgb(34, 167, 167);
+    font-weight: bold;
+  }
+  .therapy-section img {
+  height: 300px;   /* yahan ap height adjust kar sakti hain (250px, 300px, 350px) */
+  width: 100%;
+  object-fit: cover; /* image ko crop karke box fill karega */
+  border-radius: 10px;
+}
+</style>
+
+
+ <!-- Footer -->
+<footer class="text-light pt-5 pb-3" style="background-color: rgb(34, 167, 167);">
+  <div class="container">
+    <div class="row">
+      
+      <!-- Logo Column -->
+      <div class="col-md-3">
+        <img src="../image/clinic logo.png" alt="Zara Clinic Logo" class="img-fluid mb-3" style="max-width: 150px;">
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3">
+        <h5 class="text-uppercase mb-3" style="color: rgb(19, 75, 75)";>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+          <li><a href="service.html" class="text-light text-decoration-none">Services</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Services -->
+      <div class="col-md-3">
+        <h5 class="text-uppercase mb-3" style="color: rgb(19, 75, 75)";>Our Services</h5>
+        <ul class="list-unstyled">
+           <li><a href="service.html" class="text-light text-decoration-none">Beauty Aids</a></li>
+          <li><a href="service.html" class="text-light text-decoration-none">Medical Aids</a></li>
+          <li><a href="service.html" class="text-light text-decoration-none">Alternative Therapies</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="col-md-3">
+        <h5 class="text-uppercase mb-3" style="color: rgb(19, 75, 75)";>Contact Us</h5>
+        <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>123 Main Street, City</p>
+        <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+92 300 1234567</p>
+        <p><i class="bi bi-envelope-fill me-2"></i>info@zaraclinic.com</p>
+        <div>
+          <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-light">
+    <div class="text-center">
+      <p class="mb-0" style="color: rgb(19, 75, 75)";>&copy; 2025 Zara Clinic. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
